@@ -27,9 +27,10 @@
             let input = event.target.value.replace(/\D/g, ''); // Remove non-numeric characters
             event.target.value = input.slice(0, 3); // Limit to 3 digits
         }
+        
     </script>
 </head>
-<body class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white font-sans">
+<body style="background-color: #adc178;" class="text-white font-sans">
 
     <div class="container mx-auto p-8">
         <div class="max-w-lg mx-auto bg-white p-8 shadow-2xl rounded-lg mt-16 animate__animated animate__fadeIn">
@@ -108,11 +109,16 @@
                 </div>
 
                 <!-- Submit Button -->
+                 
+<a href="{{ url('/') }}" style="color:rgb(0, 0, 0);" class="inline-flex items-center px-4 py-2 border border-transparent rounded-md font-semibold text-xs uppercase tracking-widest hover:bg-green-500 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 transition ease-in-out duration-150">
+    {{ __('< Back to Home') }}
+</a>
                 <button 
                     type="submit" 
-                    class="w-full bg-gradient-to-r from-purple-600 to-pink-500 text-white py-4 rounded-lg font-semibold shadow-xl hover:bg-gradient-to-l hover:from-pink-500 hover:to-purple-600 transition duration-300 transform hover:scale-105">
+                    class="w-full text-white py-4 rounded-lg font-semibold shadow-xl hover:from-[#6c584c] hover:to-[#adc178] transition duration-300 transform hover:scale-105" style="background-color:rgb(200, 216, 157); color:black">
                     Submit Payment
                 </button>
+                 
             </form>
         </div>
     </div>
